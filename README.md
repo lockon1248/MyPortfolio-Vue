@@ -37,7 +37,7 @@ MyPortfolio-Vue/
 ```
 
 ## 環境需求
-- Node.js 18+（建議與 Vite 官方相容的 LTS 版本）
+- Node.js 20.19+（20.x）或 22.12+（建議使用相容的 LTS 版本）
 - npm 9+（或使用 pnpm / yarn 亦可自行調整）
 
 ## 快速開始

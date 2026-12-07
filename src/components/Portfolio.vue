@@ -35,7 +35,16 @@ import flyBird from "@/assets/img/portfolio/flyBird.png";
 import spark from "@/assets/img/portfolio/spark.png";
 import todoList from "@/assets/img/portfolio/todoList.png";
 import astroPersonal from "@/assets/img/portfolio/astroPersonal.png";
+import mahjongTrainer from "@/assets/img/portfolio/mahjongTrainer.png";
 const portfolioData = ref([
+  {
+    title: "台灣 16 張麻將",
+    type: "WEB",
+    describe: "這是我獨立開發的台灣 16 張麻將練習器，玩家可以在瀏覽器中與三位 AI 玩家進行單機對局。",
+    img: mahjongTrainer,
+    git: "https://github.com/lockon1248/mahjongTrainer",
+    demo: "https://mahjong-trainer-ebon.vercel.app/",
+  },
   {
     title: "飛鳥時攝",
     type: "WEB",
