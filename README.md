@@ -37,7 +37,7 @@ MyPortfolio-Vue/
 ```
 
 ## 環境需求
-- Node.js 20.19+（20.x）或 22.12+（建議使用相容的 LTS 版本）
+- Node.js 26.x（本機開發與 Vercel 建置）
 - npm 9+（或使用 pnpm / yarn 亦可自行調整）
 
 ## 快速開始
